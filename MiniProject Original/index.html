@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish National Parks | Home</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+    <header id="mainHeading">
+        <h1>Irish National Parks</h1>
+    </header>
+
+    <nav>
+        <input type="checkbox" id="menu_toggle">
+        <label for="menu_toggle" class="menu_icon">&#9776;</label>
+
+        <ul class="navbar">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="parks.html">Parks &amp; Trails</a></li>
+            <li><a href="planner.html">Trip Planner</a></li>
+            <li><a href="safety.html">Trail Safety</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="subheading">
+            <div class="main_container">
+                <h2>Welcome to Irish National Parks</h2>
+                <p>Explore five of Ireland's National Parks, view popular hiking trails and main attractions, check live weather conditions, and plan your next outdoor trip.</p>
+                <div class="hero_image">
+                    <img src="images/hero.jpg" alt="Mountain trail in an Irish National Park">
+                </div>
+                <div class="hero_buttons">
+                    <a href="parks.html" class="button">View Parks</a>
+                    <a href="planner.html" class="button button_secondary">Plan a Trip</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section main_container">
+            <h2 class="section_title">Website Features</h2>
+            <div class="card_container">
+                <div class="card">
+                    <h3>5 National Parks</h3>
+                    <p>Read about Wicklow Mountains, Killarney, Connemara, Glenveagh, and Wild Nephin along with their top trails.</p>
+                    <a href="parks.html" class="button">See Parks</a>
+                </div>
+
+                <div class="card">
+                    <h3>Live Weather Check</h3>
+                    <p>Check the current temperature and wind speed at each park before you go hiking.</p>
+                    <a href="parks.html#weather_section" class="button">Check Weather</a>
+                </div>
+
+                <div class="card">
+                    <h3>Trip &amp; Hike Planner</h3>
+                    <p>Calculate your estimated hiking hours and make a checklist of gear and places to visit.</p>
+                    <a href="planner.html" class="button">Open Planner</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Irish National Parks Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

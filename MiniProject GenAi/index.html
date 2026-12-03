@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish National Parks | Home</title>
+    <!-- Google Fonts: Merriweather (Headings) & Inter (Body & Navigation) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+    <!-- Unified Professional Header & Navigation Bar -->
+    <header class="site_header">
+        <div class="main_container nav_wrapper">
+            <a href="index.html" class="brand_logo">
+                <span class="brand_title">Irish National Parks</span>
+                <span class="brand_subtitle">Trails, Weather &amp; Trip Planner</span>
+            </a>
+
+            <input type="checkbox" id="menu_toggle">
+            <label for="menu_toggle" class="menu_icon" aria-label="Toggle Menu">&#9776;</label>
+
+            <nav aria-label="Main Navigation">
+                <ul class="navbar">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="parks.html">Parks &amp; Trails</a></li>
+                    <li><a href="planner.html">Trip Planner</a></li>
+                    <li><a href="safety.html">Trail Safety</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="subheading">
+            <div class="main_container">
+                <h2>Welcome to Irish National Parks</h2>
+                <p>Explore five of Ireland's National Parks, view popular hiking trails and main attractions, check live weather conditions, and plan your next outdoor trip.</p>
+                
+                <!-- Dynamic banner shown if a trip is saved in localStorage -->
+                <div id="saved_trip_banner" class="saved_trip_banner" hidden></div>
+
+                <div class="hero_image">
+                    <img src="images/hero.jpg" alt="Mountain trail in an Irish National Park">
+                </div>
+                <div class="hero_buttons">
+                    <a href="parks.html" class="button">View Parks</a>
+                    <a href="planner.html" class="button button_secondary">Plan a Trip</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section main_container">
+            <h2 class="section_title">Website Features</h2>
+            <div class="card_container">
+                <div class="card">
+                    <h3>5 National Parks</h3>
+                    <p>Read about Wicklow Mountains, Killarney, Connemara, Glenveagh, and Wild Nephin along with their top trails.</p>
+                    <a href="parks.html" class="button">See Parks</a>
+                </div>
+
+                <div class="card">
+                    <h3>Live Weather Check</h3>
+                    <p>Check the current temperature and wind speed at each park before you go hiking.</p>
+                    <a href="parks.html#weather_section" class="button">Check Weather</a>
+                </div>
+
+                <div class="card">
+                    <h3>Trip &amp; Hike Planner</h3>
+                    <p>Calculate your estimated hiking hours and save your gear checklist automatically in your browser.</p>
+                    <a href="planner.html" class="button">Open Planner</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Irish National Parks Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

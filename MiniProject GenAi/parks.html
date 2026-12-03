@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish National Parks | Home</title>
+    <!-- Google Fonts: Merriweather (Headings) & Inter (Body & Navigation) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+    <!-- Unified Professional Header & Navigation Bar -->
+    <header class="site_header">
+        <div class="main_container nav_wrapper">
+            <a href="index.html" class="brand_logo">
+                <span class="brand_title">Irish National Parks</span>
+                <span class="brand_subtitle">Trails, Weather &amp; Trip Planner</span>
+            </a>
+
+            <input type="checkbox" id="menu_toggle">
+            <label for="menu_toggle" class="menu_icon" aria-label="Toggle Menu">&#9776;</label>
+
+            <nav aria-label="Main Navigation">
+                <ul class="navbar">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="parks.html" class="active">Parks &amp; Trails</a></li>
+                    <li><a href="planner.html">Trip Planner</a></li>
+                    <li><a href="safety.html">Trail Safety</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main_container section">
+        <h2>National Parks &amp; Hike Trails</h2>
+        <p class="page_intro">Choose a park below to check the live weather, or filter the parks by trail difficulty.</p>
+
+        <section id="weather_section" class="weather_panel">
+            <h3>Live Park Weather</h3>
+            <p>Select a park to view the current temperature and wind speed:</p>
+            <div class="weather_controls">
+                <label for="weather_park_select">National Park:</label>
+                <select id="weather_park_select">
+                    <option value="">-- Choose a Park --</option>
+                    <option value="wicklow">Wicklow Mountains National Park</option>
+                    <option value="killarney">Killarney National Park</option>
+                    <option value="connemara">Connemara National Park</option>
+                    <option value="glenveagh">Glenveagh National Park</option>
+                    <option value="wildnephin">Wild Nephin National Park</option>
+                </select>
+            </div>
+            <div id="weather_result" class="weather_result">
+                <p>Select a park from the dropdown above to see live weather.</p>
+            </div>
+        </section>
+
+        <!-- Trail Difficulty Filter Bar -->
+        <section class="filter_bar" aria-label="Filter parks by difficulty">
+            <span class="filter_label">Filter by Difficulty:</span>
+            <div class="filter_buttons">
+                <button type="button" class="filter_btn active" data-filter="All">All Parks</button>
+                <button type="button" class="filter_btn" data-filter="Easy">Easy</button>
+                <button type="button" class="filter_btn" data-filter="Moderate">Moderate</button>
+                <button type="button" class="filter_btn" data-filter="Strenuous">Strenuous</button>
+            </div>
+            <span id="filter_status" class="filter_status">Showing 5 parks</span>
+        </section>
+
+        <div class="parks_grid">
+            <div class="park_card" data-difficulty="Strenuous">
+                <img src="images/wicklow.jpg" alt="Glendalough in Wicklow Mountains National Park">
+                <div class="park_header">
+                    <h3>Wicklow Mountains National Park</h3>
+                    <span class="badge badge_strenuous">Strenuous</span>
+                </div>
+                <p class="park_location">County Wicklow</p>
+                <p><strong>Attractions:</strong> Glendalough Monastic Site, Upper Lake, and Poulanass Waterfall.</p>
+                <p><strong>Main Hike:</strong> The Spinc Loop (9 km - Strenuous).</p>
+            </div>
+
+            <div class="park_card" data-difficulty="Moderate">
+                <img src="images/killarney.jpg" alt="Lakes and mountains in Killarney National Park">
+                <div class="park_header">
+                    <h3>Killarney National Park</h3>
+                    <span class="badge badge_moderate">Moderate</span>
+                </div>
+                <p class="park_location">County Kerry</p>
+                <p><strong>Attractions:</strong> Torc Waterfall, Muckross House, and Ross Castle.</p>
+                <p><strong>Main Hike:</strong> Torc Mountain Trail (7.5 km - Moderate).</p>
+            </div>
+
+            <div class="park_card" data-difficulty="Moderate">
+                <img src="images/connemara.jpg" alt="Diamond Hill in Connemara National Park">
+                <div class="park_header">
+                    <h3>Connemara National Park</h3>
+                    <span class="badge badge_moderate">Moderate</span>
+                </div>
+                <p class="park_location">County Galway</p>
+                <p><strong>Attractions:</strong> Letterfrack Visitor Centre and Twelve Bens viewpoints.</p>
+                <p><strong>Main Hike:</strong> Diamond Hill Upper Loop (7 km - Moderate).</p>
+            </div>
+
+            <div class="park_card" data-difficulty="Easy">
+                <img src="images/glenveagh.jpg" alt="Glenveagh Castle in Donegal">
+                <div class="park_header">
+                    <h3>Glenveagh National Park</h3>
+                    <span class="badge badge_easy">Easy</span>
+                </div>
+                <p class="park_location">County Donegal</p>
+                <p><strong>Attractions:</strong> Glenveagh Castle, Walled Gardens, and Lough Veagh.</p>
+                <p><strong>Main Hike:</strong> Lakeside Walk (7 km - Easy).</p>
+            </div>
+
+            <div class="park_card" data-difficulty="Easy">
+                <img src="images/wildnephin.jpg" alt="Wild Nephin National Park in Mayo">
+                <div class="park_header">
+                    <h3>Wild Nephin National Park</h3>
+                    <span class="badge badge_easy">Easy</span>
+                </div>
+                <p class="park_location">County Mayo</p>
+                <p><strong>Attractions:</strong> Ballycroy Visitor Centre, Nephin Beg Mountains, and Dark Sky Park.</p>
+                <p><strong>Main Hike:</strong> Tochar Daithi Ban Trail (4 km - Easy to Moderate).</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Irish National Parks Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish National Parks | Trip Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+    <header id="mainHeading">
+        <h1>Irish National Parks</h1>
+    </header>
+
+    <nav>
+        <input type="checkbox" id="menu_toggle">
+        <label for="menu_toggle" class="menu_icon">&#9776;</label>
+
+        <ul class="navbar">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="parks.html">Parks &amp; Trails</a></li>
+            <li><a href="planner.html" class="active">Trip Planner</a></li>
+            <li><a href="safety.html">Trail Safety</a></li>
+        </ul>
+    </nav>
+
+    <main class="main_container section">
+        <h2>National Park Trip Planner</h2>
+        <p class="page_intro">Fill out the form below to create your trip summary and add items to your hiking checklist.</p>
+
+        <div class="planner_grid">
+            <section class="form_panel">
+                <h3>Trip Form</h3>
+                <form id="trip_form" novalidate>
+                    <div class="form_group">
+                        <label for="hiker_name">Your Name *</label>
+                        <input type="text" id="hiker_name" name="hiker_name" placeholder="Enter your name">
+                    </div>
+
+                    <div class="form_group">
+                        <label for="park_select">Choose National Park *</label>
+                        <select id="park_select" name="park_select">
+                            <option value="">-- Select a Park --</option>
+                            <option value="Wicklow Mountains National Park">Wicklow Mountains National Park</option>
+                            <option value="Killarney National Park">Killarney National Park</option>
+                            <option value="Connemara National Park">Connemara National Park</option>
+                            <option value="Glenveagh National Park">Glenveagh National Park</option>
+                            <option value="Wild Nephin National Park">Wild Nephin National Park</option>
+                        </select>
+                    </div>
+
+                    <div class="form_group">
+                        <label for="trip_days">Number of Days (1-14) *</label>
+                        <input type="number" id="trip_days" name="trip_days" placeholder="e.g. 2">
+                    </div>
+
+                    <fieldset class="form_group radio_fieldset">
+                        <legend>Trail Difficulty *</legend>
+                        <label class="radio_label">
+                            <input type="radio" name="difficulty" value="Easy"> Easy (2 hrs/day)
+                        </label>
+                        <label class="radio_label">
+                            <input type="radio" name="difficulty" value="Moderate"> Moderate (4 hrs/day)
+                        </label>
+                        <label class="radio_label">
+                            <input type="radio" name="difficulty" value="Strenuous"> Strenuous (6 hrs/day)
+                        </label>
+                        <div id="difficulty_error"></div>
+                    </fieldset>
+
+                    <div class="form_group">
+                        <label for="trip_notes">Places to Visit / Notes *</label>
+                        <textarea id="trip_notes" name="trip_notes" rows="3" placeholder="Write any trails or attractions you want to see"></textarea>
+                    </div>
+
+                    <button type="submit" class="button button_full">Create Trip Summary</button>
+                </form>
+            </section>
+
+            <div class="planner_outputs">
+                <section class="output_panel">
+                    <h3>Your Trip Summary</h3>
+                    <div id="trip_summary" class="summary_box">
+                        <p>Submit the form on the left to see your trip details here.</p>
+                    </div>
+                </section>
+
+                <section class="output_panel">
+                    <h3>Hike &amp; Gear Checklist</h3>
+                    <p class="small_note">Add gear or attractions to your list, or click Remove to delete them.</p>
+                    <div class="checklist_controls">
+                        <input type="text" id="checklist_input" placeholder="e.g. Rain Jacket or Torc Waterfall">
+                        <button type="button" id="add_checklist_btn" class="button button_secondary">Add Item</button>
+                    </div>
+                    <ul id="checklist_list" class="checklist_items"></ul>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Irish National Parks Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

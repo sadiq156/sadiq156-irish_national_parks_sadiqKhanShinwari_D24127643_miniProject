@@ -1,0 +1,701 @@
+/* =========================================================
+   Irish National Parks - Main Stylesheet (miniProjectGenAI)
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
+    font-size: 16px;
+    background-color: #f4f7f5;
+    color: #1f2924;
+    line-height: 1.65;
+}
+
+main {
+    flex: 1;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.main_container {
+    width: 90%;
+    max-width: 1060px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 32px 0;
+}
+
+/* Typography Hierarchy */
+h1, h2, h3 {
+    font-family: 'Merriweather', Georgia, serif;
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    margin-top: 0;
+}
+
+h2 {
+    font-size: 1.75rem;
+    color: #1b4332;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.2rem;
+    color: #1b4332;
+    margin-bottom: 8px;
+}
+
+.page_intro {
+    margin-bottom: 22px;
+    color: #4b5c53;
+    font-size: 1.02rem;
+}
+
+/* Professional Unified Header & Navigation Bar */
+.site_header {
+    background-color: #1b4332;
+    border-bottom: 3px solid #0d241a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 3px 12px rgba(13, 36, 26, 0.18);
+}
+
+.nav_wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    gap: 20px;
+}
+
+.brand_logo {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand_title {
+    font-family: 'Merriweather', Georgia, serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.01em;
+}
+
+.brand_subtitle {
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #b7e4c7;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+
+.navbar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    display: block;
+    padding: 9px 16px;
+    color: #e8f5ee;
+    text-decoration: none;
+    font-size: 0.94rem;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar a:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+}
+
+.navbar a.active {
+    background-color: #2d6a4f;
+    color: #ffffff;
+    box-shadow: inset 0 0 0 1px rgba(183, 228, 199, 0.45);
+}
+
+#menu_toggle {
+    display: none;
+}
+
+.menu_icon {
+    display: none;
+    font-size: 26px;
+    padding: 4px 10px;
+    cursor: pointer;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 18px;
+    background-color: #2d6a4f;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #1b4332;
+    border-radius: 6px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.94rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.button:hover {
+    background-color: #1b4332;
+    transform: translateY(-1px);
+}
+
+.button_secondary {
+    background-color: #ffffff;
+    color: #1b4332;
+    border: 2px solid #1b4332;
+}
+
+.button_secondary:hover {
+    background-color: #e6f2ec;
+    color: #1b4332;
+}
+
+.button_full {
+    width: 100%;
+}
+
+/* Welcome / Subheading Section (Home Page) */
+.subheading {
+    background-color: #ffffff;
+    padding: 32px 0;
+    text-align: center;
+    border-bottom: 1px solid #d5e2db;
+}
+
+.subheading p {
+    max-width: 740px;
+    margin: 0 auto 16px;
+    color: #4b5c53;
+}
+
+.saved_trip_banner {
+    background-color: #e6f2ec;
+    border: 1px solid #2d6a4f;
+    color: #1b4332;
+    padding: 10px 16px;
+    border-radius: 6px;
+    max-width: 680px;
+    margin: 0 auto 16px;
+    font-size: 0.94rem;
+}
+
+.saved_trip_banner a {
+    color: #1b4332;
+    font-weight: 700;
+    margin-left: 6px;
+}
+
+.hero_image img {
+    width: 100%;
+    max-width: 720px;
+    height: 300px;
+    object-fit: cover;
+    margin: 15px auto 0;
+    border: 1px solid #c7d6ce;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+}
+
+.hero_buttons {
+    margin-top: 18px;
+}
+
+.hero_buttons .button {
+    margin: 5px;
+}
+
+/* Cards (Home & Safety Pages) */
+.section_title {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.card_container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #ffffff;
+    border: 1px solid #c7d6ce;
+    border-top: 4px solid #2d6a4f;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Difficulty Badges */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.badge_easy {
+    background-color: #d8f3dc;
+    color: #1b4332;
+    border: 1px solid #52b788;
+}
+
+.badge_moderate {
+    background-color: #fff3cd;
+    color: #7c4a03;
+    border: 1px solid #e0a800;
+}
+
+.badge_strenuous {
+    background-color: #ffe5e5;
+    color: #990000;
+    border: 1px solid #cc0000;
+}
+
+/* Parks & Live Weather API Section (parks.html) */
+.weather_panel {
+    background-color: #ffffff;
+    border: 1px solid #c7d6ce;
+    border-left: 5px solid #2d6a4f;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.weather_controls {
+    margin: 12px 0;
+}
+
+.weather_controls label {
+    font-weight: 600;
+    margin-right: 8px;
+}
+
+.weather_controls select {
+    padding: 8px 12px;
+    border: 1px solid #8fa399;
+    border-radius: 6px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.94rem;
+}
+
+.weather_result {
+    background-color: #f4f7f5;
+    padding: 14px 16px;
+    border: 1px solid #c7d6ce;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.weather_result.weather_alert {
+    background-color: #ffe5e5;
+    border-color: #cc0000;
+    color: #990000;
+}
+
+/* Park Difficulty Filter Bar */
+.filter_bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff;
+    border: 1px solid #c7d6ce;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.filter_label {
+    font-weight: 600;
+    color: #1b4332;
+    font-size: 0.92rem;
+}
+
+.filter_buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.filter_btn {
+    padding: 6px 14px;
+    border: 1px solid #2d6a4f;
+    border-radius: 999px;
+    background-color: #ffffff;
+    color: #1b4332;
+    font-family: 'Inter', Arial, sans-serif;
+    font-weight: 600;
+    font-size: 0.86rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter_btn:hover {
+    background-color: #e6f2ec;
+}
+
+.filter_btn.active {
+    background-color: #1b4332;
+    color: #ffffff;
+}
+
+.filter_status {
+    margin-left: auto;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #2d6a4f;
+}
+
+.parks_grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.park_card {
+    background-color: #ffffff;
+    border: 1px solid #c7d6ce;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.park_card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.1);
+}
+
+.park_card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border: 1px solid #c7d6ce;
+    border-radius: 6px;
+    margin-bottom: 14px;
+}
+
+.park_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.park_header h3 {
+    margin-bottom: 4px;
+}
+
+.park_location {
+    color: #2d6a4f;
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin: 0 0 8px;
+}
+
+/* Trip Planner Form, Summary & Checklist (planner.html) */
+.planner_grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.form_panel,
+.output_panel {
+    background-color: #ffffff;
+    padding: 20px;
+    border: 1px solid #c7d6ce;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.output_panel {
+    margin-bottom: 20px;
+}
+
+.output_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.output_header h3 {
+    margin-bottom: 0;
+}
+
+.form_group {
+    margin-bottom: 14px;
+}
+
+.form_group label,
+.radio_fieldset legend {
+    display: block;
+    font-weight: 600;
+    font-size: 0.93rem;
+    margin-bottom: 5px;
+    color: #1b4332;
+}
+
+.form_group input[type="text"],
+.form_group input[type="number"],
+.form_group select,
+.form_group textarea {
+    width: 100%;
+    padding: 9px 11px;
+    border: 1px solid #8fa399;
+    border-radius: 6px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.94rem;
+}
+
+.form_group input:focus,
+.form_group select:focus,
+.form_group textarea:focus,
+.checklist_controls input:focus {
+    outline: 2px solid #40916c;
+    border-color: #1b4332;
+}
+
+.radio_fieldset {
+    border: 1px solid #8fa399;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.radio_label {
+    display: block;
+    font-weight: 400;
+    margin-bottom: 5px;
+    cursor: pointer;
+    color: #1f2924;
+}
+
+/* jQuery Validation Error Styling */
+input.error,
+select.error,
+textarea.error {
+    border: 2px solid #cc0000;
+    background-color: #fff2f2;
+}
+
+label.error {
+    color: #cc0000;
+    font-size: 0.84rem;
+    font-weight: 600;
+    margin-top: 4px;
+    display: block;
+}
+
+/* Trip Summary Box */
+.summary_box {
+    background-color: #f4f7f5;
+    border: 1px solid #c7d6ce;
+    border-left: 4px solid #2d6a4f;
+    padding: 14px;
+    border-radius: 6px;
+}
+
+.saved_tag {
+    display: inline-block;
+    background-color: #d8f3dc;
+    color: #1b4332;
+    font-size: 0.78rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+}
+
+/* Hike Checklist */
+.small_note {
+    font-size: 0.9rem;
+    color: #4b5c53;
+    margin-bottom: 10px;
+}
+
+.checklist_controls {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.checklist_controls input {
+    flex: 1;
+    padding: 9px 11px;
+    border: 1px solid #8fa399;
+    border-radius: 6px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.94rem;
+}
+
+.checklist_controls .button {
+    margin-top: 0;
+}
+
+.checklist_items {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.checklist_items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 9px 12px;
+    background-color: #f4f7f5;
+    border: 1px solid #c7d6ce;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.btn_delete {
+    background-color: #cc0000;
+    color: #ffffff;
+    border: 1px solid #800000;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-family: 'Inter', Arial, sans-serif;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn_delete:hover {
+    background-color: #990000;
+}
+
+/* Safety Page Box (safety.html) */
+.safety_box {
+    background-color: #ffffff;
+    border: 1px solid #c7d6ce;
+    border-left: 5px solid #2d6a4f;
+    border-radius: 8px;
+    padding: 20px;
+    margin-top: 22px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.safety_list {
+    margin-left: 20px;
+}
+
+.safety_list li {
+    margin-bottom: 8px;
+}
+
+.safety_list a {
+    color: #2d6a4f;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    width: 100%;
+    background-color: #1b4332;
+    color: #ffffff;
+    text-align: center;
+    padding: 16px 0;
+    border-top: 2px solid #0d241a;
+    margin-top: 28px;
+    font-size: 0.9rem;
+}
+
+/* Responsive Media Queries (Mobile View) */
+@media (max-width: 768px) {
+    .nav_wrapper {
+        flex-wrap: wrap;
+    }
+
+    .menu_icon {
+        display: block;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    .navbar {
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        padding-top: 8px;
+        border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    #menu_toggle:checked ~ nav .navbar {
+        display: flex;
+    }
+
+    .navbar a {
+        text-align: center;
+        padding: 10px;
+    }
+
+    .card_container,
+    .parks_grid,
+    .planner_grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filter_status {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .checklist_controls {
+        flex-direction: column;
+    }
+}

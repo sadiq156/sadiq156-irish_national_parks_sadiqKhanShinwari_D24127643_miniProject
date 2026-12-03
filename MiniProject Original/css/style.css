@@ -1,0 +1,458 @@
+/* 
+   Irish National Parks - Main Stylesheet
+*/
+
+* {
+    box-sizing: border-box; /*include padding and border in element width*/
+}
+
+html, body {
+    height: 100%; /*set full height for the page*/
+    margin: 0; /*remove default page margin*/
+}
+
+body {
+    font-family: Arial, sans-serif; /*set font style for the body*/
+    background-color: #f4f7f5; /*set light green-tinted background*/
+    color: #222; /*set dark text color*/
+    line-height: 1.6; /*set line spacing*/
+}
+
+img {
+    max-width: 100%; /*keep images inside their containers*/
+    display: block; /*remove extra space below images*/
+}
+
+.main_container {
+    width: 90%; /*set page content width to 90 percent*/
+    max-width: 1000px; /*set maximum container width*/
+    margin: 0 auto; /*center container horizontally*/
+}
+
+.section {
+    padding: 25px 0; /*add spacing above and below sections*/
+}
+
+h1, h2, h3 {
+    font-family: Georgia, serif; /*set serif font for headings*/
+    margin-top: 0; /*remove default top margin*/
+}
+
+h2, h3 {
+    color: #1b4332; /*set dark forest green color for headings*/
+}
+
+.page_intro {
+    margin-bottom: 20px; /*add space below intro paragraph*/
+}
+
+/* Main Heading Banner (Centered like Year 1 Layout) */
+#mainHeading {
+    background-color: #1b4332; /*set dark forest green background*/
+    color: white; /*set white text color*/
+    text-align: center; /*center the main title*/
+    padding: 20px 10px; /*add top and bottom padding*/
+    border-bottom: 2px solid #0d241a; /*add dark border underneath*/
+}
+
+#mainHeading h1 {
+    margin: 0; /*remove default heading margin*/
+    font-size: 2rem; /*set main heading font size*/
+}
+
+/* Navigation Bar & Hamburger Menu */
+nav {
+    background-color: #2d6a4f; /*set medium green navbar background*/
+    border-bottom: 2px solid #0d241a; /*add border underneath navbar*/
+}
+
+.navbar {
+    list-style: none; /*remove bullet points*/
+    display: flex; /*display navigation links in a row*/
+    justify-content: center; /*center links horizontally*/
+    gap: 20px; /*add gap between links*/
+    margin: 0; /*remove default margin*/
+    padding: 0; /*remove default padding*/
+}
+
+.navbar a {
+    display: block; /*make entire link box clickable*/
+    padding: 12px 18px; /*add padding inside each link*/
+    color: white; /*set white link text*/
+    text-decoration: none; /*remove underline*/
+    font-weight: bold; /*make link text bold*/
+}
+
+.navbar a:hover {
+    background-color: #40916c; /*lighter green on hover*/
+    text-decoration: underline; /*underline text on hover*/
+}
+
+.navbar a.active {
+    background-color: #1b4332; /*darker green for active page link*/
+}
+
+#menu_toggle {
+    display: none; /*hide mobile menu checkbox*/
+}
+
+.menu_icon {
+    display: none; /*hide hamburger icon on desktop screens*/
+    font-size: 28px; /*set hamburger icon size*/
+    padding: 8px 15px; /*add padding around icon*/
+    cursor: pointer; /*show pointer cursor on hover*/
+    color: white; /*set white icon color*/
+}
+
+/* Buttons */
+.button {
+    display: inline-block; /*allow padding and margin on buttons*/
+    margin-top: 8px; /*add space above button*/
+    padding: 9px 15px; /*add internal button padding*/
+    background-color: #2d6a4f; /*set green button background*/
+    color: white; /*set white button text*/
+    text-decoration: none; /*remove underline*/
+    border: 1px solid #1b4332; /*add dark green border*/
+    border-radius: 4px; /*slightly round button corners*/
+    font-family: Georgia, serif; /*match heading font*/
+    font-size: 0.95rem; /*set font size*/
+    cursor: pointer; /*show pointer cursor*/
+}
+
+.button:hover {
+    background-color: #1b4332; /*darken green on hover*/
+    text-decoration: underline; /*add underline on hover*/
+}
+
+.button_secondary {
+    background-color: #2d6a4f; /*dark green background for secondary button*/
+    color: white; /*white text*/
+    border: 1px solid #1b4332; /*dark green border*/
+}
+
+.button_secondary:hover {
+    background-color: #1b4332; /*ldarken green on hover*/
+}
+
+.button_full {
+    width: 100%; /*make submit button full width*/
+}
+
+/* Welcome / Subheading Section (Home Page) */
+.subheading {
+    background-color: white; /*set white background*/
+    padding: 25px 0; /*add top and bottom padding*/
+    text-align: center; /*center welcome text and image*/
+    border-bottom: 2px solid #1b4332; /*add bottom border*/
+}
+
+.subheading p {
+    max-width: 750px; /*keep intro paragraph readable*/
+    margin: 0 auto 15px; /*center paragraph*/
+}
+
+.hero_image img {
+    width: 100%; /*responsive width*/
+    max-width: 680px; /*limit image width*/
+    height: 280px; /*set fixed image height*/
+    object-fit: cover; /*crop without stretching*/
+    margin: 15px auto 0; /*center image*/
+    border: 2px solid #1b4332; /*add green border around image*/
+    border-radius: 6px; /*slightly round corners*/
+}
+
+.hero_buttons {
+    margin-top: 15px; /*add space above buttons*/
+}
+
+.hero_buttons .button {
+    margin: 5px; /*add small gap between buttons*/
+}
+
+/* Cards (Home & Safety Pages) */
+.section_title {
+    text-align: center; /*center section title*/
+    margin-bottom: 20px; /*add space below title*/
+}
+
+.card_container {
+    display: grid; /*arrange cards in columns*/
+    grid-template-columns: 1fr 1fr 1fr; /*three equal columns*/
+    gap: 15px; /*space between cards*/
+}
+
+.card {
+    background-color: white; /*white card background*/
+    border: 1px solid #1b4332; /*simple green border*/
+    border-radius: 6px; /*slightly round corners*/
+    padding: 15px; /*internal card padding*/
+    text-align: center; /*center card text*/
+}
+
+/* Parks & Live Weather API Section (parks.html) */
+.weather_panel {
+    background-color: white; /*white background*/
+    border: 2px solid #1b4332; /*green border*/
+    border-radius: 6px; /*slightly round corners*/
+    padding: 18px; /*internal padding*/
+    margin-bottom: 25px; /*space below weather box*/
+}
+
+.weather_controls {
+    margin: 12px 0; /*spacing above and below select box*/
+}
+
+.weather_controls label {
+    font-weight: bold; /*make label bold*/
+    margin-right: 8px; /*space between label and dropdown*/
+}
+
+.weather_controls select {
+    padding: 7px 10px; /*dropdown padding*/
+    border: 1px solid #333; /*simple border*/
+    border-radius: 4px; /*slightly round corners*/
+    font-size: 0.95rem; /*text size*/
+}
+
+.weather_result {
+    background-color: #f4f7f5; /*light tinted result box*/
+    padding: 12px; /*internal padding*/
+    border: 1px solid #999; /*simple border*/
+    border-radius: 4px; /*slightly round corners*/
+    margin-top: 10px; /*space above result*/
+}
+
+.weather_result.weather_alert {
+    background-color: #ffe5e5; /*light red background for strong wind*/
+    border-color: #cc0000; /*red border*/
+    color: #990000; /*dark red text*/
+}
+
+.parks_grid {
+    display: grid; /*grid layout matching Year 1 two-column style*/
+    grid-template-columns: 1fr 1fr; /*two equal columns*/
+    gap: 20px; /*space between park boxes*/
+}
+
+.park_card {
+    background-color: white; /*white box background*/
+    border: 1px solid #1b4332; /*green border*/
+    border-radius: 6px; /*slightly round corners*/
+    padding: 15px; /*internal padding*/
+}
+
+.park_card img {
+    width: 100%; /*full width inside box*/
+    height: 200px; /*fixed image height*/
+    object-fit: cover; /*crop without stretching*/
+    border: 1px solid #333; /*simple image border*/
+    border-radius: 4px; /*slightly round corners*/
+    margin-bottom: 12px; /*space below photo*/
+}
+
+.park_location {
+    color: #2d6a4f; /*green county label*/
+    font-weight: bold; /*bold text*/
+    margin-bottom: 8px; /*space below county*/
+}
+
+/* Trip Planner Form, Summary & Checklist (planner.html) */
+.planner_grid {
+    display: grid; /*two-column grid layout*/
+    grid-template-columns: 1fr 1fr; /*two equal columns*/
+    gap: 20px; /*space between form and right column*/
+    align-items: start; /*align boxes to top*/
+}
+
+.form_panel,
+.output_panel {
+    background-color: white; /*white box background*/
+    padding: 18px; /*internal padding*/
+    border: 1px solid #1b4332; /*simple green border*/
+    border-radius: 6px; /*slightly round corners*/
+}
+
+.output_panel {
+    margin-bottom: 20px; /*space between summary and checklist boxes*/
+}
+
+.form_group {
+    margin-bottom: 14px; /*space between form fields*/
+}
+
+.form_group label,
+.radio_fieldset legend {
+    display: block; /*place label above input*/
+    font-weight: bold; /*make label bold*/
+    margin-bottom: 5px; /*space below label*/
+}
+
+.form_group input[type="text"],
+.form_group input[type="number"],
+.form_group select,
+.form_group textarea {
+    width: 100%; /*full width inputs*/
+    padding: 8px; /*internal padding*/
+    border: 1px solid #333; /*simple border*/
+    border-radius: 4px; /*slightly round corners*/
+    font-family: Arial, sans-serif; /*match body font*/
+    font-size: 0.95rem; /*text size*/
+}
+
+.radio_fieldset {
+    border: 1px solid #333; /*border around radio buttons*/
+    border-radius: 4px; /*slightly round corners*/
+    padding: 10px; /*internal padding*/
+}
+
+.radio_label {
+    display: block; /*put each radio option on its own line*/
+    font-weight: normal; /*normal font weight*/
+    margin-bottom: 5px; /*space between radio buttons*/
+    cursor: pointer; /*pointer cursor*/
+}
+
+/* jQuery Validation Error Styling */
+input.error,
+select.error,
+textarea.error {
+    border: 2px solid #cc0000; /*red border on invalid fields*/
+    background-color: #fff2f2; /*light red background*/
+}
+
+label.error {
+    color: #cc0000; /*red error message text*/
+    font-size: 0.85rem; /*smaller font size*/
+    font-weight: bold; /*bold error text*/
+    margin-top: 4px; /*space above message*/
+    display: block; /*display on new line*/
+}
+
+/* Trip Summary Box */
+.summary_box {
+    background-color: #f4f7f5; /*light tinted background*/
+    border: 1px solid #999; /*simple border*/
+    padding: 12px; /*internal padding*/
+    border-radius: 4px; /*slightly round corners*/
+}
+
+/* Hike Checklist (Array Add & Delete) */
+.small_note {
+    font-size: 0.9rem; /*helper note size*/
+    color: #444; /*dark grey text*/
+    margin-bottom: 10px; /*space below note*/
+}
+
+.checklist_controls {
+    display: flex; /*place input and button side by side*/
+    gap: 8px; /*space between input and button*/
+    margin-bottom: 12px; /*space below input row*/
+}
+
+.checklist_controls input {
+    flex: 1; /*fill remaining width*/
+    padding: 8px; /*internal padding*/
+    border: 1px solid #333; /*simple border*/
+    border-radius: 4px; /*slightly round corners*/
+}
+
+.checklist_controls .button {
+    margin-top: 0; /*align button with text input*/
+}
+
+.checklist_items {
+    list-style: none; /*remove bullet points*/
+    padding: 0; /*remove default padding*/
+    margin: 0; /*remove default margin*/
+}
+
+.checklist_items li {
+    display: flex; /*align item text and remove button*/
+    justify-content: space-between; /*push remove button to right*/
+    align-items: center; /*vertically center*/
+    padding: 8px 10px; /*internal padding*/
+    background-color: #f4f7f5; /*light background*/
+    border: 1px solid #999; /*simple border*/
+    border-radius: 4px; /*slightly round corners*/
+    margin-bottom: 6px; /*space between items*/
+}
+
+.btn_delete {
+    background-color: #cc0000; /*red delete button*/
+    color: white; /*white text*/
+    border: 1px solid #800000; /*dark red border*/
+    padding: 4px 10px; /*button padding*/
+    border-radius: 4px; /*slightly round corners*/
+    font-size: 0.85rem; /*compact text*/
+    font-weight: bold; /*bold label*/
+    cursor: pointer; /*pointer cursor*/
+}
+
+.btn_delete:hover {
+    background-color: #990000; /*darker red on hover*/
+}
+
+/* Safety Page Box (safety.html) */
+.safety_box {
+    background-color: white; /*white background*/
+    border: 1px solid #1b4332; /*green border*/
+    border-radius: 6px; /*slightly round corners*/
+    padding: 18px; /*internal padding*/
+    margin-top: 20px; /*space above box*/
+}
+
+.safety_list {
+    margin-left: 20px; /*indent list items*/
+}
+
+.safety_list li {
+    margin-bottom: 8px; /*space between tips*/
+}
+
+.safety_list a {
+    color: #2d6a4f; /*green link color*/
+    font-weight: bold; /*bold link*/
+}
+
+/* Footer */
+footer {
+    width: 100%; /*full width footer*/
+    background-color: #1b4332; /*dark green footer background*/
+    color: white; /*white footer text*/
+    text-align: center; /*center footer text*/
+    padding: 14px 0; /*top and bottom padding*/
+    border-top: 2px solid #0d241a; /*dark top border*/
+    margin-top: 25px; /*space above footer*/
+}
+
+/* Responsive Media Queries (Mobile View) */
+@media (max-width: 768px) {
+
+    .menu_icon {
+        display: block; /*show hamburger menu on mobile*/
+    }
+
+    .navbar {
+        display: none; /*hide navbar links on mobile by default*/
+        flex-direction: column; /*stack links vertically*/
+        width: 100%; /*full screen width*/
+    }
+
+    #menu_toggle:checked + .menu_icon + .navbar {
+        display: flex; /*show links when hamburger icon is clicked*/
+    }
+
+    .navbar li {
+        text-align: center; /*center mobile links*/
+    }
+
+    .card_container,
+    .parks_grid,
+    .planner_grid {
+        grid-template-columns: 1fr; /*stack columns into 1 column on mobile*/
+    }
+
+    .checklist_controls {
+        flex-direction: column; /*stack checklist input and button on mobile*/
+    }
+}

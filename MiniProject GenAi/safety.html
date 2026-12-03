@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irish National Parks | Home</title>
+    <!-- Google Fonts: Merriweather (Headings) & Inter (Body & Navigation) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+</head>
+<body>
+
+    <!-- Unified Professional Header & Navigation Bar -->
+    <header class="site_header">
+        <div class="main_container nav_wrapper">
+            <a href="index.html" class="brand_logo">
+                <span class="brand_title">Irish National Parks</span>
+                <span class="brand_subtitle">Trails, Weather &amp; Trip Planner</span>
+            </a>
+
+            <input type="checkbox" id="menu_toggle">
+            <label for="menu_toggle" class="menu_icon" aria-label="Toggle Menu">&#9776;</label>
+
+            <nav aria-label="Main Navigation">
+                <ul class="navbar">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="parks.html">Parks &amp; Trails</a></li>
+                    <li><a href="planner.html">Trip Planner</a></li>
+                    <li><a href="safety.html" class="active">Trail Safety</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main_container section">
+        <h2>Trail Difficulty &amp; Safety Guide</h2>
+        <p class="page_intro">Check what each trail difficulty level means before planning your hike in Ireland.</p>
+
+        <div class="card_container">
+            <div class="card">
+                <span class="badge badge_easy">Easy</span>
+                <h3>Easy Trails</h3>
+                <p><strong>Suitable for:</strong> Beginners and families.</p>
+                <p>Mostly flat paths and boardwalks with gentle slopes, like the Lough Veagh walk in Glenveagh.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge badge_moderate">Moderate</span>
+                <h3>Moderate Trails</h3>
+                <p><strong>Suitable for:</strong> Regular walkers.</p>
+                <p>Steeper hills and uneven stone steps, such as Diamond Hill in Connemara or Torc Mountain in Killarney.</p>
+            </div>
+
+            <div class="card">
+                <span class="badge badge_strenuous">Strenuous</span>
+                <h3>Strenuous Trails</h3>
+                <p><strong>Suitable for:</strong> Experienced hikers.</p>
+                <p>Long routes with steep climbs and exposed ridges, such as The Spinc in Wicklow Mountains.</p>
+            </div>
+        </div>
+
+        <section class="safety_box">
+            <h3>Basic Mountain Safety Tips</h3>
+            <ul class="safety_list">
+                <li><strong>Bring Rain Gear:</strong> Weather in Irish mountains changes fast, so always pack a waterproof jacket and proper hiking boots.</li>
+                <li><strong>Check the Forecast:</strong> Use our <a href="parks.html#weather_section">Live Park Weather</a> checker before starting your walk.</li>
+                <li><strong>Stay on Marked Paths:</strong> Keep to signposted trails to stay safe and protect local wildlife habitats.</li>
+                <li><strong>Leave No Trace:</strong> Bring all rubbish home with you as there are no bins on mountain trails.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Irish National Parks Project</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
